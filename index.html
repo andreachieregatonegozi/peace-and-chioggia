@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peace and Chioggia — Prenota direttamente e risparmia il 16%</title>
+    <meta name="description" content="Peace and Chioggia, Calle Dogana 421. Due appartamenti speculari nel cuore di Chioggia: prenota direttamente e risparmia il 16% rispetto a Airbnb e Booking.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Google: Inter (corpo) e Playfair Display (titoli) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Configurazione palette personalizzata -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        cream: '#FAF7F2',
+                        sand: '#EDE6DA',
+                        charcoal: '#22252A',
+                        stone: '#5E5B56',
+                        sage: {
+                            DEFAULT: '#3A6B5C',
+                            dark: '#2D5548',
+                            light: '#E4EFEA',
+                        },
+                        terracotta: {
+                            DEFAULT: '#C46D4E',
+                            dark: '#A5573C',
+                            light: '#F8EAE4',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-cream text-charcoal font-sans antialiased min-h-screen flex flex-col selection:bg-sage/20 selection:text-charcoal overflow-x-hidden">
+
+    <!-- Sfondi decorativi morbidi -->
+    <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden" aria-hidden="true">
+        <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-sand/70 blur-3xl"></div>
+        <div class="absolute top-1/3 -left-32 w-96 h-96 rounded-full bg-sage-light/60 blur-3xl"></div>
+        <div class="absolute bottom-1/4 -right-24 w-80 h-80 rounded-full bg-terracotta-light/60 blur-3xl"></div>
+    </div>
+
+    <!-- HEADER: Logo/Nome + Selettore Lingua (IT | EN | DE | PL | ES) -->
+    <header class="sticky top-0 z-40 w-full bg-cream/90 backdrop-blur-md border-b border-sand">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <a href="#top" class="inline-flex items-center gap-2.5 text-xs sm:text-sm font-semibold tracking-[0.16em] uppercase text-charcoal">
+                <span class="w-8 h-8 rounded-xl bg-sage text-white flex items-center justify-center shadow-sm">
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5.5v-6.5h-5V21H4a1 1 0 01-1-1v-9.5z" />
+                    </svg>
+                </span>
+                <span>Peace and Chioggia</span>
+            </a>
+
+            <!-- Selettore lingua -->
+            <nav aria-label="Lingua" class="flex items-center gap-1 bg-white/90 border border-sand rounded-full p-1 shadow-sm">
+                <button type="button" onclick="setLanguage('it')" data-lang="it" class="lang-btn px-2.5 py-1 rounded-full text-xs font-medium transition-all">IT</button>
+                <span class="text-sand text-xs select-none">|</span>
+                <button type="button" onclick="setLanguage('en')" data-lang="en" class="lang-btn px-2.5 py-1 rounded-full text-xs font-medium transition-all">EN</button>
+                <span class="text-sand text-xs select-none">|</span>
+                <button type="button" onclick="setLanguage('de')" data-lang="de" class="lang-btn px-2.5 py-1 rounded-full text-xs font-medium transition-all">DE</button>
+                <span class="text-sand text-xs select-none">|</span>
+                <button type="button" onclick="setLanguage('pl')" data-lang="pl" class="lang-btn px-2.5 py-1 rounded-full text-xs font-medium transition-all">PL</button>
+                <span class="text-sand text-xs select-none">|</span>
+                <button type="button" onclick="setLanguage('es')" data-lang="es" class="lang-btn px-2.5 py-1 rounded-full text-xs font-medium transition-all">ES</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENUTO PRINCIPALE -->
+    <main id="top" class="flex-1 w-full max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-12 sm:space-y-16">
+
+        <!-- 1. HERO SECTION -->
+        <section class="w-full max-w-3xl mx-auto bg-white/90 backdrop-blur-sm border border-sand rounded-3xl shadow-[0_20px_50px_-20px_rgba(34,37,42,0.12)] p-7 sm:p-12 text-center">
+            <!-- Badge sconto -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-terracotta-light border border-terracotta/25 text-terracotta-dark text-xs sm:text-sm font-semibold tracking-wide mb-5">
+                <span class="w-2 h-2 rounded-full bg-terracotta animate-pulse"></span>
+                <span data-i18n="badge">-16% Prenotazione Diretta</span>
+            </div>
+
+            <!-- Tagline -->
+            <p data-i18n="tagline" class="font-serif italic text-sage text-base sm:text-lg mb-3">
+                La tua comoda vacanza in un'autentica calle local chioggiotta
+            </p>
+
+            <!-- Titolo -->
+            <h1 data-i18n="heroTitle" class="font-serif text-3xl sm:text-5xl font-semibold text-charcoal leading-[1.15] tracking-tight mb-5">
+                Prenota direttamente e risparmia il <span class="text-sage italic">16%</span>
+            </h1>
+
+            <!-- Sottotitolo -->
+            <p data-i18n="heroSubtitle" class="text-base sm:text-lg text-stone leading-relaxed max-w-xl mx-auto mb-8 font-light">
+                Rispetto a Airbnb e Booking risparmi subito il <strong class="font-medium text-charcoal">16%</strong> senza commissioni e con <strong class="font-medium text-charcoal">bicicletta gratuita inclusa</strong>.
+            </p>
+
+            <!-- Titolo -->
+            <h1 data-i18n="heroTitle" class="font-serif text-3xl sm:text-5xl font-semibold text-charcoal leading-[1.15] tracking-tight mb-5">
+                Prenota direttamente e risparmia il <span class="text-sage italic">15%</span>
+            </h1>
+
+            <!-- Sottotitolo -->
+            <p data-i18n="heroSubtitle" class="text-base sm:text-lg text-stone leading-relaxed max-w-xl mx-auto mb-8 font-light">
+                Rispetto a Airbnb e Booking risparmi subito il <strong class="font-medium text-charcoal">15%</strong> senza commissioni e con <strong class="font-medium text-charcoal">bicicletta gratuita inclusa</strong>.
+            </p>
+
+            <!-- Azioni principali: WhatsApp + Mostra numero (anti-scraper) -->
+            <div class="flex flex-col items-center gap-4">
+                <a id="whatsapp-link"
+                   href="#"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="group w-full sm:w-auto min-w-[270px] inline-flex items-center justify-center gap-3 bg-sage hover:bg-sage-dark active:scale-[0.98] text-white font-medium text-base sm:text-lg px-8 py-4 rounded-2xl shadow-lg shadow-sage/25 transition-all duration-200 focus:outline-none focus:ring-4 focus:ring-sage/30">
+                    <svg class="w-5 h-5 transition-transform duration-200 group-hover:scale-110" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.79 14.21c-.24.68-1.42 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.15.12.32.02.51-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.75 1.24 1.61 2 .11.1 1.98 1.77 2.41 1.96.29.13.46.11.63-.07.17-.19.72-.84.92-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.56.34.07.12.07.7-.17 1.38z"/>
+                    </svg>
+                    <span data-i18n="waBtn">Scrivici su WhatsApp</span>
+                </a>
+
+                <button type="button"
+                        id="reveal-phone-btn"
+                        onclick="revealPhone()"
+                        class="inline-flex items-center justify-center gap-2 text-sm font-medium text-charcoal hover:text-sage-dark border border-sand hover:border-sage/40 bg-cream hover:bg-sage-light px-6 py-3 rounded-full transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-sage/30">
+                    <svg class="w-4 h-4 text-sage" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+                    </svg>
+                    <span data-i18n="revealPhoneBtn">Mostra numero di telefono</span>
+                </button>
+
+                <!-- Contenitore vuoto nell'HTML statico: popolato solo dopo clic utente -->
+                <div id="revealed-phone-container" class="hidden flex-col items-center gap-2 pt-1">
+                    <div class="inline-flex items-center gap-2 bg-sage-light border border-sage/30 rounded-2xl px-4 py-2.5">
+                        <a id="phone-link"
+                           href="#"
+                           class="inline-flex items-center gap-2 text-lg sm:text-xl font-semibold tracking-wider text-sage-dark hover:text-charcoal transition-colors">
+                            <span id="phone-number"></span>
+                        </a>
+                        <button type="button"
+                                onclick="copyPhoneNumber()"
+                                title="Copia numero"
+                                aria-label="Copia il numero di telefono"
+                                class="p-2 rounded-xl text-stone hover:text-sage-dark hover:bg-white/80 transition-colors focus:outline-none focus:ring-2 focus:ring-sage/30">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.666 3.888A2.25 2.25 0 0013.5 2.25h-3c-1.03 0-1.9.693-2.166 1.638m7.332 0c.055.194.084.4.084.612v0a.75.75 0 01-.75.75H9a.75.75 0 01-.75-.75v0c0-.212.03-.418.084-.612m7.332 0c.646.049 1.288.11 1.927.184 1.1.128 1.907 1.077 1.907 2.185V19.5a2.25 2.25 0 01-2.25 2.25H6.75A2.25 2.25 0 014.5 19.5V6.257c0-1.108.806-2.057 1.907-2.185a48.208 48.208 0 011.927-.184" />
+                            </svg>
+                        </button>
+                    </div>
+                    <span data-i18n="tapToCall" class="text-xs text-stone">Tocca il numero per chiamare direttamente</span>
+                </div>
+
+                <p data-i18n="callHours" class="text-xs text-stone/90 mt-1">Orari consigliati per chiamate: tutti i giorni 9:00 – 21:00</p>
+            </div>
+        </section>
+
+        <!-- 2. DUE APPARTAMENTI SPECULARI + GALLERIA INTERATTIVA CON LIGHTBOX -->
+        <section class="bg-white/90 border border-sand rounded-3xl p-6 sm:p-10 shadow-sm space-y-6">
+            <div class="text-center max-w-2xl mx-auto">
+                <p data-i18n="aptsEyebrow" class="text-xs font-semibold uppercase tracking-[0.18em] text-terracotta mb-1">Gli spazi</p>
+                <h2 data-i18n="aptsTitle" class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal mb-3">Due appartamenti speculari e identici</h2>
+                <p data-i18n="aptsDesc" class="text-sm sm:text-base text-stone leading-relaxed">
+                    Peace and Chioggia offre <strong class="font-medium text-charcoal">due appartamenti identici e speculari</strong> (1° Piano e 2° Piano), curati e confortevoli, ideali per coppie e famiglie.
+                </p>
+                <div class="mt-4 inline-flex items-center gap-2 bg-sage-light border border-sage/25 text-sage-dark text-xs sm:text-sm font-medium px-4 py-2 rounded-full">
+                    <span data-i18n="aptsCallout">Prenotabili singolarmente oppure <strong>entrambi insieme</strong> per gruppi o due famiglie!</span>
+                </div>
+            </div>
+
+            <!-- Schede / Tab galleria -->
+            <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 pt-2">
+                <button type="button" id="tab-floor1" onclick="showGallery('floor1')" class="gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-sage text-white shadow-sm">
+                    <span data-i18n="tabFloor1">1° Piano (5 foto)</span>
+                </button>
+                <button type="button" id="tab-floor2" onclick="showGallery('floor2')" class="gallery-tab px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-cream text-stone border border-sand hover:text-charcoal hover:bg-sand/50">
+                    <span data-i18n="tabFloor2">2° Piano ed Esterni (5 foto)</span>
+                </button>
+            </div>
+
+            <!-- Griglia 1° Piano: foto-1.jpg ... foto-5.jpg -->
+            <div id="gallery-floor1" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
+                <figure class="group overflow-hidden rounded-2xl border border-sand bg-cream/60">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-sand/50 flex items-center justify-center">
+                        <img src="foto-1.jpg" alt="1° Piano - Foto 1" loading="lazy" onerror="handleImgError(this, 'foto-1.jpg')" class="w-full h-full object-cover cursor-zoom-in transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <figcaption data-i18n="f1p1" class="px-3.5 py-2.5 text-xs text-stone">1° Piano — Zona notte</figcaption>
+                </figure>
+                <figure class="group overflow-hidden rounded-2xl border border-sand bg-cream/60">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-sand/50 flex items-center justify-center">
+                        <img src="foto-2.jpg" alt="1° Piano - Foto 2" loading="lazy" onerror="handleImgError(this, 'foto-2.jpg')" class="w-full h-full object-cover cursor-zoom-in transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <figcaption data-i18n="f1p2" class="px-3.5 py-2.5 text-xs text-stone">1° Piano — Camera</figcaption>
+                </figure>
+                <figure class="group overflow-hidden rounded-2xl border border-sand bg-cream/60">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-sand/50 flex items-center justify-center">
+                        <img src="foto-3.jpg" alt="1° Piano - Foto 3" loading="lazy" onerror="handleImgError(this, 'foto-3.jpg')" class="w-full h-full object-cover cursor-zoom-in transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <figcaption data-i18n="f1p3" class="px-3.5 py-2.5 text-xs text-stone">1° Piano — Cucina e tavolo</figcaption>
+                </figure>
+                <figure class="group overflow-hidden rounded-2xl border border-sand bg-cream/60">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-sand/50 flex items-center justify-center">
+                        <img src="foto-4.jpg" alt="1° Piano - Foto 4" loading="lazy" onerror="handleImgError(this, 'foto-4.jpg')" class="w-full h-full object-cover cursor-zoom-in transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <figcaption data-i18n="f1p4" class="px-3.5 py-2.5 text-xs text-stone">1° Piano — Zona giorno</figcaption>
+                </figure>
+                <figure class="group overflow-hidden rounded-2xl border border-sand bg-cream/60 sm:col-span-2 lg:col-span-1">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-sand/50 flex items-center justify-center">
+                        <img src="foto-5.jpg" alt="1° Piano - Foto 5" loading="lazy" onerror="handleImgError(this, 'foto-5.jpg')" class="w-full h-full object-cover cursor-zoom-in transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <figcaption data-i18n="f1p5" class="px-3.5 py-2.5 text-xs text-stone">1° Piano — Bagno</figcaption>
+                </figure>
+            </div>
+
+            <!-- Griglia 2° Piano ed Esterni: foto-6.jpg ... foto-10.jpg -->
+            <div id="gallery-floor2" class="hidden grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
+                <figure class="group overflow-hidden rounded-2xl border border-sand bg-cream/60">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-sand/50 flex items-center justify-center">
+                        <img src="foto-6.jpg" alt="2° Piano - Foto 6" loading="lazy" onerror="handleImgError(this, 'foto-6.jpg')" class="w-full h-full object-cover cursor-zoom-in transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <figcaption data-i18n="f2p1" class="px-3.5 py-2.5 text-xs text-stone">2° Piano — Camera</figcaption>
+                </figure>
+                <figure class="group overflow-hidden rounded-2xl border border-sand bg-cream/60">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-sand/50 flex items-center justify-center">
+                        <img src="foto-7.jpg" alt="2° Piano - Foto 7" loading="lazy" onerror="handleImgError(this, 'foto-7.jpg')" class="w-full h-full object-cover cursor-zoom-in transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <figcaption data-i18n="f2p2" class="px-3.5 py-2.5 text-xs text-stone">2° Piano — Dettaglio</figcaption>
+                </figure>
+                <figure class="group overflow-hidden rounded-2xl border border-sand bg-cream/60">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-sand/50 flex items-center justify-center">
+                        <img src="foto-8.jpg" alt="2° Piano - Foto 8" loading="lazy" onerror="handleImgError(this, 'foto-8.jpg')" class="w-full h-full object-cover cursor-zoom-in transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <figcaption data-i18n="f2p3" class="px-3.5 py-2.5 text-xs text-stone">2° Piano — Interni</figcaption>
+                </figure>
+                <figure class="group overflow-hidden rounded-2xl border border-sand bg-cream/60">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-sand/50 flex items-center justify-center">
+                        <img src="foto-9.jpg" alt="Esterni - Foto 9" loading="lazy" onerror="handleImgError(this, 'foto-9.jpg')" class="w-full h-full object-cover cursor-zoom-in transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <figcaption data-i18n="f2p4" class="px-3.5 py-2.5 text-xs text-stone">Esterni — Calle Dogana 421</figcaption>
+                </figure>
+                <figure class="group overflow-hidden rounded-2xl border border-sand bg-cream/60 sm:col-span-2 lg:col-span-1">
+                    <div class="aspect-[4/3] w-full overflow-hidden bg-sand/50 flex items-center justify-center">
+                        <img src="foto-10.jpg" alt="Esterni - Foto 10" loading="lazy" onerror="handleImgError(this, 'foto-10.jpg')" class="w-full h-full object-cover cursor-zoom-in transition-transform duration-300 group-hover:scale-105">
+                    </div>
+                    <figcaption data-i18n="f2p5" class="px-3.5 py-2.5 text-xs text-stone">Esterni — Biciclette gratuite</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- 3. CONFRONTO RAPIDO PREZZI & COME FUNZIONA IN 3 PASSI -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- Confronto prezzi -->
+            <div class="bg-white/90 border border-sand rounded-3xl p-6 sm:p-8 shadow-sm flex flex-col justify-between">
+                <div>
+                    <h2 data-i18n="compareTitle" class="font-serif text-2xl font-semibold text-charcoal">Quanto risparmi davvero?</h2>
+                    <p data-i18n="compareSub" class="text-sm text-stone mt-1 mb-6">Esempio pratico per un weekend a Chioggia.</p>
+
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between p-4 rounded-2xl bg-cream border border-sand">
+                            <span data-i18n="portalLabel" class="text-sm font-medium text-stone">Airbnb / Booking</span>
+                            <span class="text-lg font-semibold text-stone line-through">€ 200</span>
+                        </div>
+                        <div class="flex items-center justify-between p-4 rounded-2xl bg-sage-light border border-sage/30">
+                            <div>
+                                <p data-i18n="directLabel" class="text-sm font-semibold text-sage-dark">Prenotazione diretta</p>
+                                <p data-i18n="directBonus" class="text-xs text-sage">Bici gratuita + convenzione spiaggia</p>
+                            </div>
+                            <span class="text-2xl font-bold text-sage-dark">€ 168</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-5 inline-flex items-center justify-center gap-2 bg-terracotta-light text-terracotta-dark text-sm font-semibold px-4 py-2.5 rounded-2xl">
+                    <span data-i18n="saveTag">Risparmio € 32 (-16%)</span>
+                </div>
+            </div>
+
+            <!-- Come funziona in 3 passi -->
+            <div class="bg-white/90 border border-sand rounded-3xl p-6 sm:p-8 shadow-sm">
+                <h2 data-i18n="stepsTitle" class="font-serif text-2xl font-semibold text-charcoal mb-6">Come funziona in 3 passi</h2>
+                <div class="space-y-5">
+                    <div class="flex items-start gap-4">
+                        <div class="w-9 h-9 rounded-full bg-terracotta-light text-terracotta-dark font-semibold text-sm flex items-center justify-center shrink-0">1</div>
+                        <div>
+                            <h3 data-i18n="step1Title" class="text-sm sm:text-base font-semibold text-charcoal">Scrivici su WhatsApp o chiama</h3>
+                            <p data-i18n="step1Desc" class="text-xs sm:text-sm text-stone mt-0.5">Contattaci su WhatsApp o clicca per mostrare il numero e verificare subito le date.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-9 h-9 rounded-full bg-sage-light text-sage-dark font-semibold text-sm flex items-center justify-center shrink-0">2</div>
+                        <div>
+                            <h3 data-i18n="step2Title" class="text-sm sm:text-base font-semibold text-charcoal">Blocca il prezzo scontato (-16%)</h3>
+                            <p data-i18n="step2Desc" class="text-xs sm:text-sm text-stone mt-0.5">Applichiamo subito lo sconto del 16% senza alcuna commissione di intermediazione.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-9 h-9 rounded-full bg-sand text-charcoal font-semibold text-sm flex items-center justify-center shrink-0">3</div>
+                        <div>
+                            <h3 data-i18n="step3Title" class="text-sm sm:text-base font-semibold text-charcoal">Ricevi la conferma</h3>
+                            <p data-i18n="step3Desc" class="text-xs sm:text-sm text-stone mt-0.5">Ti inviamo tutti i dettagli del soggiorno via WhatsApp o email.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. VANTAGGI ESCLUSIVI -->
+        <section class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+            <div class="bg-white/90 border border-sand rounded-3xl p-6 text-center shadow-sm">
+                <div class="w-12 h-12 rounded-2xl bg-terracotta-light text-terracotta flex items-center justify-center mx-auto mb-3">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9.568 3H5.25A2.25 2.25 0 003 5.25v4.318c0 .597.237 1.17.659 1.591l9.581 9.581c.699.699 1.78.872 2.607.33a18.095 18.095 0 005.223-5.223c.542-.827.369-1.908-.33-2.607L11.16 3.66A2.25 2.25 0 009.568 3z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 6h.008v.008H6V6z" />
+                    </svg>
+                </div>
+                <h3 data-i18n="perk1Title" class="text-base font-semibold text-charcoal">Sconto 16%</h3>
+                <p data-i18n="perk1Sub" class="text-xs sm:text-sm text-stone mt-1">Rispetto ai prezzi su Airbnb e Booking</p>
+            </div>
+
+            <div class="bg-white/90 border border-sand rounded-3xl p-6 text-center shadow-sm">
+                <div class="w-12 h-12 rounded-2xl bg-sage-light text-sage flex items-center justify-center mx-auto mb-3">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="5.5" cy="17.5" r="3.5" />
+                        <circle cx="18.5" cy="17.5" r="3.5" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 6a1 1 0 100-2 1 1 0 000 2zm-3 11.5L9 9l4 1 2 4h3.5" />
+                    </svg>
+                </div>
+                <h3 data-i18n="perk2Title" class="text-base font-semibold text-charcoal">Bicicletta gratuita</h3>
+                <p data-i18n="perk2Sub" class="text-xs sm:text-sm text-stone mt-1">Inclusa per chi prenota direttamente</p>
+            </div>
+
+            <div class="bg-white/90 border border-sand rounded-3xl p-6 text-center shadow-sm">
+                <div class="w-12 h-12 rounded-2xl bg-terracotta-light text-terracotta-dark flex items-center justify-center mx-auto mb-3">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+                    </svg>
+                </div>
+                <h3 data-i18n="perk3Title" class="text-base font-semibold text-charcoal">Spiaggia Astoria convenzionata</h3>
+                <p data-i18n="perk3Sub" class="text-xs sm:text-sm text-stone mt-1">Agevolazioni riservate ai nostri ospiti</p>
+            </div>
+        </section>
+
+        <!-- 5. POSIZIONE E MAPPA -->
+        <section class="bg-white/90 border border-sand rounded-3xl p-6 sm:p-10 shadow-sm">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+                <div>
+                    <p data-i18n="mapEyebrow" class="text-xs font-semibold uppercase tracking-[0.18em] text-terracotta mb-1">Posizione strategica</p>
+                    <h2 data-i18n="mapTitle" class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal">Calle Dogana 421, Chioggia</h2>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Calle+Dogana+421,+30015+Chioggia+VE,+Italia"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-sage-dark hover:text-charcoal bg-sage-light hover:bg-sand px-4 py-2 rounded-full transition-colors w-fit">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+                    </svg>
+                    <span data-i18n="openMaps">Apri in Google Maps</span>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-5 gap-6 items-stretch">
+                <!-- Mappa Google Maps incorporata -->
+                <div class="lg:col-span-3 w-full h-72 sm:h-80 rounded-2xl overflow-hidden border border-sand bg-sand/40">
+                    <iframe
+                        title="Mappa Calle Dogana 421, Chioggia"
+                        class="w-full h-full border-0"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        src="https://maps.google.com/maps?q=Calle%20Dogana%20421%20Chioggia&t=&z=15&ie=UTF8&iwloc=&output=embed">
+                    </iframe>
+                </div>
+
+                <!-- Distanze principali -->
+                <div class="lg:col-span-2 flex flex-col justify-center gap-3.5">
+                    <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-cream border border-sand">
+                        <div class="w-9 h-9 rounded-xl bg-sage-light text-sage flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p data-i18n="dist1Title" class="text-sm font-semibold text-charcoal">2 min a piedi dal vaporetto</p>
+                            <p data-i18n="dist1Sub" class="text-xs text-stone">Collegamento rapido per Venezia e laguna</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-cream border border-sand">
+                        <div class="w-9 h-9 rounded-xl bg-terracotta-light text-terracotta flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 00-16.536-1.84M7.5 14.25L5.106 5.272" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p data-i18n="dist2Title" class="text-sm font-semibold text-charcoal">5 min dai supermercati</p>
+                            <p data-i18n="dist2Sub" class="text-xs text-stone">Tutto il necessario a portata di mano</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-cream border border-sand">
+                        <div class="w-9 h-9 rounded-xl bg-sand text-charcoal flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p data-i18n="dist3Title" class="text-sm font-semibold text-charcoal">10 min dal bus</p>
+                            <p data-i18n="dist3Sub" class="text-xs text-stone">Comodo per arrivare e spostarsi facilmente</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-terracotta-light/70 border border-terracotta/25">
+                        <div class="w-9 h-9 rounded-xl bg-white text-terracotta flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24" aria-hidden="true">
+                                <circle cx="5.5" cy="17.5" r="3.5" />
+                                <circle cx="18.5" cy="17.5" r="3.5" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 6a1 1 0 100-2 1 1 0 000 2zm-3 11.5L9 9l4 1 2 4h3.5" />
+                            </svg>
+                        </div>
+                        <div>
+                            <p data-i18n="dist4Title" class="text-sm font-semibold text-charcoal">10 min in bici dalle spiagge</p>
+                            <p data-i18n="dist4Sub" class="text-xs text-terracotta-dark font-medium">Spiaggia Astoria convenzionata</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. FAQ PERSONALIZZATE -->
+        <section class="bg-white/90 border border-sand rounded-3xl p-6 sm:p-10 shadow-sm">
+            <h2 data-i18n="faqTitle" class="font-serif text-2xl sm:text-3xl font-semibold text-charcoal text-center mb-8">Domande frequenti</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="bg-cream border border-sand rounded-2xl p-5">
+                    <h3 data-i18n="faq1Q" class="text-sm font-semibold text-charcoal mb-2">Come posso pagare?</h3>
+                    <p data-i18n="faq1A" class="text-xs sm:text-sm text-stone leading-relaxed">Bonifico bancario o contanti (non è disponibile il POS in struttura).</p>
+                </div>
+                <div class="bg-cream border border-sand rounded-2xl p-5">
+                    <h3 data-i18n="faq2Q" class="text-sm font-semibold text-charcoal mb-2">C'è la cancellazione gratuita?</h3>
+                    <p data-i18n="faq2A" class="text-xs sm:text-sm text-stone leading-relaxed">No, non è prevista la cancellazione gratuita.</p>
+                </div>
+                <div class="bg-cream border border-sand rounded-2xl p-5">
+                    <h3 data-i18n="faq3Q" class="text-sm font-semibold text-charcoal mb-2">Quali sono gli orari di check-in e check-out?</h3>
+                    <p data-i18n="faq3A" class="text-xs sm:text-sm text-stone leading-relaxed">Orari flessibili concordati direttamente insieme in base alle tue esigenze di viaggio.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. FOOTER UFFICIALE CON CIN E CIR ESATTI -->
+    <footer class="w-full bg-charcoal text-cream/90 mt-12 border-t border-charcoal">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 text-center space-y-4">
+            <p class="font-serif text-xl font-medium text-white">Peace and Chioggia</p>
+            <p class="text-xs sm:text-sm text-cream/75">Calle Dogana 421, 30015 Chioggia (VE), Italia</p>
+
+            <!-- Codici CIN e CIR ufficiali -->
+            <div class="max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs text-cream/85">
+                <div class="bg-white/5 border border-white/10 rounded-2xl px-4 py-3">
+                    <p data-i18n="footerApt1" class="font-semibold text-white mb-1">Appartamento 1° Piano</p>
+                    <p class="font-mono tracking-wide">CIN: IT027008C2MU832NQ2 · CIR: 027008-LOC-02460</p>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl px-4 py-3">
+                    <p data-i18n="footerApt2" class="font-semibold text-white mb-1">Appartamento 2° Piano</p>
+                    <p class="font-mono tracking-wide">CIN: IT027008C2K445E5I7 · CIR: 027008-LOC-02459</p>
+                </div>
+            </div>
+
+            <p class="text-[11px] text-cream/50 pt-3">© <span id="year"></span> Peace and Chioggia</p>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX MODALE -->
+    <div id="lightbox"
+         onclick="closeLightbox(event)"
+         class="fixed inset-0 z-50 hidden items-center justify-center bg-charcoal/90 backdrop-blur-sm p-4 sm:p-8"
+         role="dialog"
+         aria-modal="true"
+         aria-label="Anteprima immagine">
+        <button type="button"
+                onclick="closeLightbox()"
+                aria-label="Chiudi anteprima"
+                class="absolute top-4 right-4 sm:top-6 sm:right-6 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+        </button>
+        <div class="max-w-4xl w-full flex flex-col items-center gap-3" onclick="event.stopPropagation()">
+            <img id="lightbox-img" src="" alt="" class="max-h-[80vh] w-auto rounded-2xl shadow-2xl object-contain bg-charcoal">
+            <p id="lightbox-caption" class="text-cream text-sm sm:text-base font-medium text-center"></p>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICA COPIA NUMERO -->
+    <div id="toast"
+         class="fixed bottom-6 left-1/2 -translate-x-1/2 bg-charcoal text-cream text-xs sm:text-sm font-medium px-4 py-2.5 rounded-full shadow-lg opacity-0 pointer-events-none transition-all duration-300 translate-y-2 z-50">
+        Numero copiato negli appunti
+    </div>
+
+    <!-- SCRIPT: Traduzioni 5 lingue, numero anti-scraper, tab galleria, lightbox, fallback immagini -->
+    <script>
+        /* Numero di telefono ricomposto solo via JavaScript al clic (non presente in chiaro nell'HTML) */
+        const p1 = '+39';
+        const p2 = '345';
+        const p3 = '307';
+        const p4 = '8157';
+
+        function getFormattedPhone() {
+            return [p1, p2, p3, p4].join(' ');
+        }
+
+        function getRawPhone(includePlus) {
+            const digits = [p1, p2, p3, p4].join('').replace(/[^\d+]/g, '');
+            return includePlus ? digits : digits.replace('+', '');
+        }
+
+        const translations = {
+            it: {
+                badge: '-16% Prenotazione Diretta',
+                tagline: "La tua comoda vacanza in un'autentica calle local chioggiotta",
+                heroTitle: 'Prenota direttamente e risparmia il <span class="text-sage italic">16%</span>',
+                heroSubtitle: 'Rispetto a Airbnb e Booking risparmi subito il <strong class="font-medium text-charcoal">16%</strong> senza commissioni e con <strong class="font-medium text-charcoal">bicicletta gratuita inclusa</strong>.',
+                waBtn: 'Scrivici su WhatsApp',
+                revealPhoneBtn: 'Mostra numero di telefono',
+                tapToCall: 'Tocca il numero per chiamare direttamente',
+                callHours: 'Orari consigliati per chiamate: tutti i giorni 9:00 – 21:00',
+                waText: 'Ciao! Vorrei informazioni per una prenotazione diretta a Peace and Chioggia con lo sconto del 16%.',
+                aptsEyebrow: 'Gli spazi',
+                aptsTitle: 'Due appartamenti speculari e identici',
+                aptsDesc: 'Peace and Chioggia offre <strong class="font-medium text-charcoal">due appartamenti identici e speculari</strong> (1° Piano e 2° Piano), curati e confortevoli, ideali per coppie e famiglie.',
+                aptsCallout: 'Prenotabili singolarmente oppure <strong>entrambi insieme</strong> per gruppi o due famiglie!',
+                tabFloor1: '1° Piano (5 foto)',
+                tabFloor2: '2° Piano ed Esterni (5 foto)',
+                f1p1: '1° Piano — Zona notte',
+                f1p2: '1° Piano — Camera',
+                f1p3: '1° Piano — Cucina e tavolo',
+                f1p4: '1° Piano — Zona giorno',
+                f1p5: '1° Piano — Bagno',
+                f2p1: '2° Piano — Camera',
+                f2p2: '2° Piano — Dettaglio',
+                f2p3: '2° Piano — Interni',
+                f2p4: 'Esterni — Calle Dogana 421',
+                f2p5: 'Esterni — Biciclette gratuite',
+                compareTitle: 'Quanto risparmi davvero?',
+                compareSub: 'Esempio pratico per un weekend a Chioggia.',
+                portalLabel: 'Airbnb / Booking',
+                directLabel: 'Prenotazione diretta',
+                directBonus: 'Bici gratuita + convenzione spiaggia',
+                saveTag: 'Risparmio € 32 (-16%)',
+                stepsTitle: 'Come funziona in 3 passi',
+                step1Title: 'Scrivici su WhatsApp o chiama',
+                step1Desc: 'Contattaci su WhatsApp o clicca per mostrare il numero e verificare subito le date.',
+                step2Title: 'Blocca il prezzo scontato (-16%)',
+                step2Desc: 'Applichiamo subito lo sconto del 16% senza alcuna commissione di intermediazione.',
+                step3Title: 'Ricevi la conferma',
+                step3Desc: 'Ti inviamo tutti i dettagli del soggiorno via WhatsApp o email.',
+                perk1Title: 'Sconto 16%',
+                perk1Sub: 'Rispetto ai prezzi su Airbnb e Booking',
+                perk2Title: 'Bicicletta gratuita',
+                perk2Sub: 'Inclusa per chi prenota direttamente',
+                perk3Title: 'Spiaggia Astoria convenzionata',
+                perk3Sub: 'Agevolazioni riservate ai nostri ospiti',
+                mapEyebrow: 'Posizione strategica',
+                mapTitle: 'Calle Dogana 421, Chioggia',
+                openMaps: 'Apri in Google Maps',
+                dist1Title: '2 min a piedi dal vaporetto',
+                dist1Sub: 'Collegamento rapido per Venezia e laguna',
+                dist2Title: '5 min dai supermercati',
+                dist2Sub: 'Tutto il necessario a portata di mano',
+                dist3Title: '10 min dal bus',
+                dist3Sub: 'Comodo per arrivare e spostarsi facilmente',
+                dist4Title: '10 min in bici dalle spiagge',
+                dist4Sub: 'Spiaggia Astoria convenzionata',
+                faqTitle: 'Domande frequenti',
+                faq1Q: 'Come posso pagare?',
+                faq1A: 'Bonifico bancario o contanti (non è disponibile il POS in struttura).',
+                faq2Q: "C'è la cancellazione gratuita?",
+                faq2A: 'No, non è prevista la cancellazione gratuita.',
+                faq3Q: 'Quali sono gli orari di check-in e check-out?',
+                faq3A: 'Orari flessibili concordati direttamente insieme in base alle tue esigenze di viaggio.',
+                footerApt1: 'Appartamento 1° Piano',
+                footerApt2: 'Appartamento 2° Piano',
+                toast: 'Numero copiato negli appunti'
+            },
+            en: {
+                badge: '-16% Direct Booking',
+                tagline: 'Your comfortable holiday in an authentic local alley in Chioggia',
+                heroTitle: 'Book directly and save <span class="text-sage italic">16%</span>',
+                heroSubtitle: 'Compared to Airbnb and Booking you save <strong class="font-medium text-charcoal">16%</strong> with no fees and a <strong class="font-medium text-charcoal">free bicycle included</strong>.',
+                waBtn: 'Message us on WhatsApp',
+                revealPhoneBtn: 'Show phone number',
+                tapToCall: 'Tap the number to call directly',
+                callHours: 'Best calling hours: every day 9:00 AM – 9:00 PM',
+                waText: 'Hi! I would like information for a direct booking at Peace and Chioggia with the 16% discount.',
+                aptsEyebrow: 'The spaces',
+                aptsTitle: 'Two identical, mirror-image apartments',
+                aptsDesc: 'Peace and Chioggia offers <strong class="font-medium text-charcoal">two identical, mirror-image apartments</strong> (1st Floor and 2nd Floor), ideal for couples and families.',
+                aptsCallout: 'Bookable individually or <strong>both together</strong> for groups or two families!',
+                tabFloor1: '1st Floor (5 photos)',
+                tabFloor2: '2nd Floor & Exterior (5 photos)',
+                f1p1: '1st Floor — Sleeping area',
+                f1p2: '1st Floor — Bedroom',
+                f1p3: '1st Floor — Kitchen & table',
+                f1p4: '1st Floor — Living area',
+                f1p5: '1st Floor — Bathroom',
+                f2p1: '2nd Floor — Bedroom',
+                f2p2: '2nd Floor — Detail',
+                f2p3: '2nd Floor — Interiors',
+                f2p4: 'Exterior — Calle Dogana 421',
+                f2p5: 'Exterior — Free bicycles',
+                compareTitle: 'How much do you save?',
+                compareSub: 'Practical example for a weekend in Chioggia.',
+                portalLabel: 'Airbnb / Booking',
+                directLabel: 'Direct booking',
+                directBonus: 'Free bike + beach partner deal',
+                saveTag: 'You save € 32 (-16%)',
+                stepsTitle: 'How it works in 3 steps',
+                step1Title: 'Message on WhatsApp or call',
+                step1Desc: 'Contact us on WhatsApp or reveal the number to check availability right away.',
+                step2Title: 'Lock in the discounted price (-16%)',
+                step2Desc: 'We apply the 16% discount right away with zero commissions.',
+                step3Title: 'Receive confirmation',
+                step3Desc: 'We send all stay details via WhatsApp or email.',
+                perk1Title: '16% Discount',
+                perk1Sub: 'Compared to Airbnb and Booking prices',
+                perk2Title: 'Free bicycle',
+                perk2Sub: 'Included for direct bookings',
+                perk3Title: 'Partner Spiaggia Astoria',
+                perk3Sub: 'Special rates reserved for our guests',
+                mapEyebrow: 'Strategic location',
+                mapTitle: 'Calle Dogana 421, Chioggia',
+                openMaps: 'Open in Google Maps',
+                dist1Title: '2 min walk from the vaporetto',
+                dist1Sub: 'Fast connection to Venice and the lagoon',
+                dist2Title: '5 min from supermarkets',
+                dist2Sub: 'Everything you need close by',
+                dist3Title: '10 min from the bus stop',
+                dist3Sub: 'Easy to arrive and get around',
+                dist4Title: '10 min by bike to the beaches',
+                dist4Sub: 'Partner beach Spiaggia Astoria',
+                faqTitle: 'Frequently asked questions',
+                faq1Q: 'How can I pay?',
+                faq1A: 'Bank transfer or cash (no card terminal on site).',
+                faq2Q: 'Is free cancellation available?',
+                faq2A: 'No, free cancellation is not available.',
+                faq3Q: 'What are the check-in and check-out times?',
+                faq3A: 'Flexible hours arranged directly based on your travel plans.',
+                footerApt1: '1st Floor Apartment',
+                footerApt2: '2nd Floor Apartment',
+                toast: 'Phone number copied to clipboard'
+            },
+            de: {
+                badge: '-16% Direktbuchung',
+                tagline: 'Ihr komfortabler Urlaub in einer authentischen Gasse in Chioggia',
+                heroTitle: 'Direkt buchen und <span class="text-sage italic">16%</span> sparen',
+                heroSubtitle: 'Gegenüber Airbnb und Booking sparen Sie <strong class="font-medium text-charcoal">16%</strong> ohne Gebühren und mit <strong class="font-medium text-charcoal">kostenlosem Fahrrad</strong>.',
+                waBtn: 'Schreib uns auf WhatsApp',
+                revealPhoneBtn: 'Telefonnummer anzeigen',
+                tapToCall: 'Nummer antippen, um direkt anzurufen',
+                callHours: 'Telefonzeiten: täglich 9:00 – 21:00 Uhr',
+                waText: 'Hallo! Ich möchte Informationen zu einer Direktbuchung bei Peace and Chioggia mit 16% Rabatt.',
+                aptsEyebrow: 'Die Unterkunft',
+                aptsTitle: 'Zwei identische, spiegelverkehrte Apartments',
+                aptsDesc: 'Peace and Chioggia bietet <strong class="font-medium text-charcoal">zwei identische, spiegelverkehrte Apartments</strong> (1. und 2. Stock), ideal für Paare und Familien.',
+                aptsCallout: 'Einzeln oder <strong>beide zusammen</strong> buchbar — ideal für Gruppen oder zwei Familien!',
+                tabFloor1: '1. Stock (5 Fotos)',
+                tabFloor2: '2. Stock & Außenbereich (5 Fotos)',
+                f1p1: '1. Stock — Schlafbereich',
+                f1p2: '1. Stock — Schlafzimmer',
+                f1p3: '1. Stock — Küche & Tisch',
+                f1p4: '1. Stock — Wohnbereich',
+                f1p5: '1. Stock — Bad',
+                f2p1: '2. Stock — Schlafzimmer',
+                f2p2: '2. Stock — Detail',
+                f2p3: '2. Stock — Innenbereich',
+                f2p4: 'Außenbereich — Calle Dogana 421',
+                f2p5: 'Außenbereich — Kostenlose Fahrräder',
+                compareTitle: 'Wie viel sparen Sie wirklich?',
+                compareSub: 'Praktisches Beispiel für ein Wochenende in Chioggia.',
+                portalLabel: 'Airbnb / Booking',
+                directLabel: 'Direktbuchung',
+                directBonus: 'Kostenloses Rad + Strandpartner',
+                saveTag: 'Sie sparen € 32 (-16%)',
+                stepsTitle: 'So funktioniert es in 3 Schritten',
+                step1Title: 'WhatsApp schreiben oder anrufen',
+                step1Desc: 'Kontaktieren Sie uns per WhatsApp oder lassen Sie sich die Nummer anzeigen.',
+                step2Title: 'Rabattpreis sichern (-16%)',
+                step2Desc: 'Sofort 16% Nachlass ohne Vermittlungsgebühren.',
+                step3Title: 'Bestätigung erhalten',
+                step3Desc: 'Sie erhalten alle Details per WhatsApp oder E-Mail.',
+                perk1Title: '16% Rabatt',
+                perk1Sub: 'Gegenüber Airbnb und Booking',
+                perk2Title: 'Kostenloses Fahrrad',
+                perk2Sub: 'Inklusive bei Direktbuchung',
+                perk3Title: 'Partnerstrand Spiaggia Astoria',
+                perk3Sub: 'Sonderkonditionen für unsere Gäste',
+                mapEyebrow: 'Top-Lage',
+                mapTitle: 'Calle Dogana 421, Chioggia',
+                openMaps: 'In Google Maps öffnen',
+                dist1Title: '2 Min. zu Fuß zum Vaporetto',
+                dist1Sub: 'Schnelle Verbindung nach Venedig & Lagune',
+                dist2Title: '5 Min. zu Supermärkten',
+                dist2Sub: 'Alles Wichtige ganz in der Nähe',
+                dist3Title: '10 Min. zum Bus',
+                dist3Sub: 'Bequeme An- und Abreise',
+                dist4Title: '10 Min. mit dem Rad zum Strand',
+                dist4Sub: 'Partnerstrand Spiaggia Astoria',
+                faqTitle: 'Häufige Fragen',
+                faq1Q: 'Wie kann ich bezahlen?',
+                faq1A: 'Banküberweisung oder Barzahlung (kein Kartenlesegerät vor Ort).',
+                faq2Q: 'Gibt es eine kostenlose Stornierung?',
+                faq2A: 'Nein, eine kostenlose Stornierung ist nicht vorgesehen.',
+                faq3Q: 'Wie sind die Check-in- und Check-out-Zeiten?',
+                faq3A: 'Flexible Zeiten nach direkter Absprache.',
+                footerApt1: 'Apartment 1. Stock',
+                footerApt2: 'Apartment 2. Stock',
+                toast: 'Nummer in die Zwischenablage kopiert'
+            },
+            pl: {
+                badge: '-16% Rezerwacja bezpośrednia',
+                tagline: 'Twój wygodny wypoczynek w autentycznej lokalnej uliczce w Chioggii',
+                heroTitle: 'Zarezerwuj bezpośrednio i oszczędź <span class="text-sage italic">16%</span>',
+                heroSubtitle: 'W porównaniu z Airbnb i Booking oszczędzasz <strong class="font-medium text-charcoal">16%</strong> bez prowizji i z <strong class="font-medium text-charcoal">darmowym rowerem</strong>.',
+                waBtn: 'Napisz na WhatsApp',
+                revealPhoneBtn: 'Pokaż numer telefonu',
+                tapToCall: 'Dotknij numeru, aby zadzwonić bezpośrednio',
+                callHours: 'Godziny telefonów: codziennie 9:00 – 21:00',
+                waText: 'Cześć! Chciałbym zapytać o rezerwację bezpośrednią w Peace and Chioggia ze zniżką 16%.',
+                aptsEyebrow: 'Wnętrza',
+                aptsTitle: 'Dwa identyczne, lustrzane apartamenty',
+                aptsDesc: 'Peace and Chioggia oferuje <strong class="font-medium text-charcoal">dwa identyczne, lustrzane apartamenty</strong> (1. i 2. piętro), idealne dla par i rodzin.',
+                aptsCallout: 'Możliwość rezerwacji osobno lub <strong>obu razem</strong> dla grup lub dwóch rodzin!',
+                tabFloor1: '1. Piętro (5 zdjęć)',
+                tabFloor2: '2. Piętro i zewnątrz (5 zdjęć)',
+                f1p1: '1. Piętro — Strefa nocna',
+                f1p2: '1. Piętro — Sypialnia',
+                f1p3: '1. Piętro — Kuchnia i stół',
+                f1p4: '1. Piętro — Część dzienna',
+                f1p5: '1. Piętro — Łazienka',
+                f2p1: '2. Piętro — Sypialnia',
+                f2p2: '2. Piętro — Detal',
+                f2p3: '2. Piętro — Wnętrze',
+                f2p4: 'Zewnątrz — Calle Dogana 421',
+                f2p5: 'Zewnątrz — Darmowe rowery',
+                compareTitle: 'Ile naprawdę oszczędzasz?',
+                compareSub: 'Praktyczny przykład na weekend w Chioggii.',
+                portalLabel: 'Airbnb / Booking',
+                directLabel: 'Rezerwacja bezpośrednia',
+                directBonus: 'Darmowy rower + zniżka na plażę',
+                saveTag: 'Oszczędzasz € 32 (-16%)',
+                stepsTitle: 'Jak to działa w 3 krokach',
+                step1Title: 'Napisz na WhatsApp lub zadzwoń',
+                step1Desc: 'Skontaktuj się przez WhatsApp lub odkryj numer, aby sprawdzić dostępność.',
+                step2Title: 'Zablokuj niższą cenę (-16%)',
+                step2Desc: 'Naliczamy -16% natychmiast, bez żadnych prowizji.',
+                step3Title: 'Otrzymaj potwierdzenie',
+                step3Desc: 'Wyślemy wszystkie szczegóły na WhatsApp lub e-mail.',
+                perk1Title: 'Zniżka 16%',
+                perk1Sub: 'W porównaniu z Airbnb i Booking',
+                perk2Title: 'Darmowy rower',
+                perk2Sub: 'W cenie przy rezerwacji bezpośredniej',
+                perk3Title: 'Plaża partnerska Spiaggia Astoria',
+                perk3Sub: 'Zniżki dla naszych gości',
+                mapEyebrow: 'Świetna lokalizacja',
+                mapTitle: 'Calle Dogana 421, Chioggia',
+                openMaps: 'Otwórz w Google Maps',
+                dist1Title: '2 min pieszo do vaporetto',
+                dist1Sub: 'Szybkie połączenie z Wenecją i laguną',
+                dist2Title: '5 min do supermarketów',
+                dist2Sub: 'Wszystko, czego potrzebujesz, blisko domu',
+                dist3Title: '10 min do autobusu',
+                dist3Sub: 'Wygodny dojazd i komunikacja',
+                dist4Title: '10 min rowerem na plaże',
+                dist4Sub: 'Plaża partnerska Spiaggia Astoria',
+                faqTitle: 'Często zadawane pytania',
+                faq1Q: 'Jak mogę zapłacić?',
+                faq1A: 'Przelew bankowy lub gotówka (nie posiadamy terminala kartowego na miejscu).',
+                faq2Q: 'Czy jest bezpłatne odwołanie rezerwacji?',
+                faq2A: 'Nie, bezpłatne odwołanie nie jest dostępne.',
+                faq3Q: 'Jakie są godziny zameldowania i wymeldowania?',
+                faq3A: 'Elastyczne godziny ustalane bezpośrednio według Twoich potrzeb.',
+                footerApt1: 'Apartament 1. Piętro',
+                footerApt2: 'Apartament 2. Piętro',
+                toast: 'Numer skopiowany do schowka'
+            },
+            es: {
+                badge: '-16% Reserva Directa',
+                tagline: 'Tus cómodas vacaciones en una auténtica calle local de Chioggia',
+                heroTitle: 'Reserva directamente y ahorra un <span class="text-sage italic">16%</span>',
+                heroSubtitle: 'Respecto a Airbnb y Booking ahorras un <strong class="font-medium text-charcoal">16%</strong> sin comisiones y con <strong class="font-medium text-charcoal">bicicleta gratuita incluida</strong>.',
+                waBtn: 'Escríbenos por WhatsApp',
+                revealPhoneBtn: 'Mostrar número de teléfono',
+                tapToCall: 'Toca el número para llamar directamente',
+                callHours: 'Horario de llamadas: todos los días 9:00 – 21:00',
+                waText: '¡Hola! Me gustaría información para una reserva directa en Peace and Chioggia con el 16% de descuento.',
+                aptsEyebrow: 'Los espacios',
+                aptsTitle: 'Dos apartamentos simétricos e idénticos',
+                aptsDesc: 'Peace and Chioggia ofrece <strong class="font-medium text-charcoal">dos apartamentos idénticos y simétricos</strong> (1ª y 2ª planta), ideales para parejas y familias.',
+                aptsCallout: '¡Se pueden reservar por separado o <strong>ambos juntos</strong> para grupos o dos familias!',
+                tabFloor1: '1ª Planta (5 fotos)',
+                tabFloor2: '2ª Planta y Exterior (5 fotos)',
+                f1p1: '1ª Planta — Zona de noche',
+                f1p2: '1ª Planta — Dormitorio',
+                f1p3: '1ª Planta — Cocina y mesa',
+                f1p4: '1ª Planta — Zona de día',
+                f1p5: '1ª Planta — Baño',
+                f2p1: '2ª Planta — Dormitorio',
+                f2p2: '2ª Planta — Detalle',
+                f2p3: '2ª Planta — Interiores',
+                f2p4: 'Exterior — Calle Dogana 421',
+                f2p5: 'Exterior — Bicicletas gratuitas',
+                compareTitle: '¿Cuánto ahorras realmente?',
+                compareSub: 'Ejemplo práctico para un fin de semana en Chioggia.',
+                portalLabel: 'Airbnb / Booking',
+                directLabel: 'Reserva directa',
+                directBonus: 'Bici gratis + convenio de playa',
+                saveTag: 'Ahorras € 32 (-16%)',
+                stepsTitle: 'Cómo funciona en 3 pasos',
+                step1Title: 'Escríbenos por WhatsApp o llama',
+                step1Desc: 'Contáctanos por WhatsApp o muestra el número para comprobar disponibilidad.',
+                step2Title: 'Asegura el precio rebajado (-16%)',
+                step2Desc: 'Aplicamos el 16% de descuento al instante sin comisiones.',
+                step3Title: 'Recibe la confirmación',
+                step3Desc: 'Te enviamos todos los detalles por WhatsApp o email.',
+                perk1Title: 'Descuento 16%',
+                perk1Sub: 'Respecto a los precios de Airbnb y Booking',
+                perk2Title: 'Bicicleta gratuita',
+                perk2Sub: 'Incluida al reservar directamente',
+                perk3Title: 'Playa Astoria conveniada',
+                perk3Sub: 'Ventajas reservadas para nuestros huéspedes',
+                mapEyebrow: 'Ubicación estratégica',
+                mapTitle: 'Calle Dogana 421, Chioggia',
+                openMaps: 'Abrir en Google Maps',
+                dist1Title: '2 min a pie del vaporetto',
+                dist1Sub: 'Conexión rápida con Venecia y la laguna',
+                dist2Title: '5 min de supermercados',
+                dist2Sub: 'Todo lo necesario muy cerca',
+                dist3Title: '10 min del autobús',
+                dist3Sub: 'Cómodo para llegar y moverse',
+                dist4Title: '10 min en bici de las playas',
+                dist4Sub: 'Playa Astoria conveniada',
+                faqTitle: 'Preguntas frecuentes',
+                faq1Q: '¿Cómo puedo pagar?',
+                faq1A: 'Transferencia bancaria o efectivo (no hay datáfono en el alojamiento).',
+                faq2Q: '¿Hay cancelación gratuita?',
+                faq2A: 'No, no se ofrece cancelación gratuita.',
+                faq3Q: '¿Cuáles son los horarios de check-in y check-out?',
+                faq3A: 'Horarios flexibles acordados directamente según tu viaje.',
+                footerApt1: 'Apartamento 1ª Planta',
+                footerApt2: 'Apartamento 2ª Planta',
+                toast: 'Número copiado al portapapeles'
+            }
+        };
+
+        // Cambio lingua istantaneo
+        function setLanguage(lang) {
+            if (!translations[lang]) return;
+            document.documentElement.lang = lang;
+            const dict = translations[lang];
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) el.innerHTML = dict[key];
+            });
+
+            // Aggiorna link WhatsApp via JS nella lingua selezionata
+            const waLink = document.getElementById('whatsapp-link');
+            if (waLink) {
+                waLink.href = 'https://wa.me/' + getRawPhone(false) + '?text=' + encodeURIComponent(dict.waText);
+            }
+
+            // Aggiorna stile bottoni lingua
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                const active = btn.getAttribute('data-lang') === lang;
+                btn.className = active
+                    ? 'lang-btn px-2.5 py-1 rounded-full text-xs font-semibold bg-sage text-white shadow-sm transition-all'
+                    : 'lang-btn px-2.5 py-1 rounded-full text-xs font-medium text-stone hover:text-charcoal hover:bg-sand/60 transition-all';
+            });
+
+            const toast = document.getElementById('toast');
+            if (toast) toast.textContent = dict.toast;
+        }
+
+        // Rivela il numero di telefono solo dopo il clic dell'utente (anti-scraper)
+        function revealPhone() {
+            const btn = document.getElementById('reveal-phone-btn');
+            const container = document.getElementById('revealed-phone-container');
+            const phoneSpan = document.getElementById('phone-number');
+            const phoneLink = document.getElementById('phone-link');
+
+            if (btn && container && phoneSpan && phoneLink) {
+                phoneSpan.textContent = getFormattedPhone();
+                phoneLink.href = 'tel:' + getRawPhone(true);
+                btn.classList.add('hidden');
+                container.classList.remove('hidden');
+                container.classList.add('flex');
+            }
+        }
+
+        // Copia il numero negli appunti usando execCommand('copy')
+        function copyPhoneNumber() {
+            const phoneText = document.getElementById('phone-number')?.textContent?.trim();
+            const toast = document.getElementById('toast');
+            if (!phoneText || !toast) return;
+
+            try {
+                const tempInput = document.createElement('textarea');
+                tempInput.value = phoneText;
+                tempInput.style.position = 'fixed';
+                tempInput.style.opacity = '0';
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                document.execCommand('copy');
+                document.body.removeChild(tempInput);
+
+                toast.classList.remove('opacity-0', 'translate-y-2');
+                toast.classList.add('opacity-100', 'translate-y-0');
+                setTimeout(() => {
+                    toast.classList.remove('opacity-100', 'translate-y-0');
+                    toast.classList.add('opacity-0', 'translate-y-2');
+                }, 2200);
+            } catch (err) {
+                console.error('Impossibile copiare il numero:', err);
+            }
+        }
+
+        // Switch schede galleria
+        function showGallery(floor) {
+            const f1 = document.getElementById('gallery-floor1');
+            const f2 = document.getElementById('gallery-floor2');
+            const t1 = document.getElementById('tab-floor1');
+            const t2 = document.getElementById('tab-floor2');
+
+            if (floor === 'floor1') {
+                f1.classList.remove('hidden');
+                f2.classList.add('hidden');
+                t1.className = 'gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-sage text-white shadow-sm';
+                t2.className = 'gallery-tab px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-cream text-stone border border-sand hover:text-charcoal hover:bg-sand/50';
+            } else {
+                f1.classList.add('hidden');
+                f2.classList.remove('hidden');
+                t2.className = 'gallery-tab px-5 py-2.5 rounded-full text-sm font-semibold transition-all bg-sage text-white shadow-sm';
+                t1.className = 'gallery-tab px-5 py-2.5 rounded-full text-sm font-medium transition-all bg-cream text-stone border border-sand hover:text-charcoal hover:bg-sand/50';
+            }
+        }
+
+        // Fallback elegante se il file immagine locale non è ancora stato caricato
+        function handleImgError(img, filename) {
+            img.onerror = null;
+            img.classList.remove('cursor-zoom-in', 'object-cover', 'group-hover:scale-105');
+            img.style.display = 'none';
+            const parent = img.parentElement;
+            if (parent && !parent.querySelector('.img-placeholder')) {
+                const ph = document.createElement('div');
+                ph.className = 'img-placeholder w-full h-full flex flex-col items-center justify-center text-center p-4 text-stone/80';
+                ph.innerHTML = '<span class="text-xs font-medium uppercase tracking-wider text-sage mb-1">Foto in attesa</span><span class="text-xs font-mono bg-white/80 border border-sand px-2.5 py-1 rounded-lg">' + filename + '</span>';
+                parent.appendChild(ph);
+            }
+        }
+
+        // Lightbox a schermo intero
+        function openLightbox(src, alt) {
+            const lightbox = document.getElementById('lightbox');
+            const img = document.getElementById('lightbox-img');
+            const caption = document.getElementById('lightbox-caption');
+            img.src = src;
+            img.alt = alt || '';
+            caption.textContent = alt || '';
+            lightbox.classList.remove('hidden');
+            lightbox.classList.add('flex');
+        }
+
+        function closeLightbox(event) {
+            if (event && event.target && event.target.id !== 'lightbox') return;
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.add('hidden');
+            lightbox.classList.remove('flex');
+        }
+
+        document.querySelectorAll('#gallery-floor1 img, #gallery-floor2 img').forEach(img => {
+            img.addEventListener('click', () => {
+                if (img.style.display === 'none') return;
+                const fig = img.closest('figure');
+                const cap = fig ? fig.querySelector('figcaption')?.textContent : img.alt;
+                openLightbox(img.src, cap);
+            });
+        });
+
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        // Inizializzazione
+        document.getElementById('year').textContent = new Date().getFullYear();
+        setLanguage('it');
+    </script>
+</body>
+</html>
